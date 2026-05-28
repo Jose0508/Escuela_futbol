@@ -1,0 +1,258 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Escuela de Fútbol Lula</title>
+
+    <!-- TAILWIND -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- NAVBAR FLEXBOX -->
+    <!-- ========================= -->
+
+    <header>
+
+        <nav class="menu">
+
+            <h1>⚽ Lula Futbol Club</h1>
+
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#programas">Programas</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#inscripcion">Inscripción</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+
+                <!-- NUEVOS BOTONES -->
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Registro</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- HERO -->
+    <!-- ========================= -->
+
+    <section id="inicio" class="hero text-center text-white">
+
+        <h2>
+            Forma tu talento con nosotros
+        </h2>
+
+        <p>
+            Escuela de fútbol para niños y jóvenes
+        </p>
+
+        <a href="register.html" class="btn-principal">
+            Inscríbete Ahora
+        </a>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- NOSOTROS -->
+    <!-- ========================= -->
+
+    <section id="nosotros">
+
+        <h2>
+            Sobre Nosotros
+        </h2>
+
+        <p class="texto-central">
+            Somos una escuela dedicada a la formación deportiva,
+            técnica y disciplinaria de jóvenes futbolistas.
+        </p>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- PROGRAMAS -->
+    <!-- ========================= -->
+
+    <section id="programas">
+
+        <h2>
+            Programas
+        </h2>
+
+        <!-- GRID RESPONSIVO TAILWIND -->
+        <div class="cards grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <div class="card bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition duration-300">
+
+    <img src="img/infantil.jpg" alt="Categoría infantil">
+
+    <div class="contenido-card">
+
+        <h3>
+            Infantil 5-8 años
+        </h3>
+
+        <p>
+            Formación básica, coordinación y diversión.
+        </p>
+
+    </div>
+
+</div>
+<div class="card bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition duration-300">
+
+    <img src="img/juvenil.jpg" alt="Categoría juvenil">
+
+    <div class="contenido-card">
+
+        <h3>
+            Juvenil 9-13 años
+        </h3>
+
+        <p>
+            Desarrollo técnico y táctico profesional.
+        </p>
+
+    </div>
+
+</div>
+
+            <div class="card bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition duration-300">
+
+    <img src="img/competitivo.jpg" alt="Categoría competitiva">
+
+    <div class="contenido-card">
+
+        <h3>
+            Competitivo 14-18 años
+        </h3>
+
+        <p>
+            Preparación avanzada para torneos y ligas.
+        </p>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- GALERÍA -->
+    <!-- ========================= -->
+
+    <section id="galeria">
+
+        <h2>
+            Galería
+        </h2>
+
+        <div class="imagenes">
+
+            <img src="img/imagen1.jpg" alt="Entrenamiento de fútbol en cancha">
+
+            <img src="img/imagen2.jpg" alt="Jugadores jóvenes practicando pases">
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- VIDEO -->
+    <!-- ========================= -->
+
+    <section id="video">
+
+        <h2>
+            Video Institucional
+        </h2>
+
+        <iframe
+            width="1820" height="415" src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+            title="Video institucional de la escuela de fútbol"
+            allowfullscreen>
+        </iframe>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FORMULARIO -->
+    <!-- ========================= -->
+
+    <section id="inscripcion">
+
+        <h2>
+            Formulario de Inscripción
+        </h2>
+
+        <form action="#" method="post">
+
+            <label for="nombre">
+                Nombre completo
+            </label>
+
+            <input
+                id="nombre"
+                name="nombre"
+                type="text"
+                placeholder="Nombre completo"
+                required>
+
+            <label for="edad">
+                Edad
+            </label>
+
+            <input
+                id="edad"
+                name="edad"
+                type="number"
+                placeholder="Edad"
+                required>
+
+            <label for="correo">
+                Correo
+            </label>
+
+            <input
+                id="correo"
+                name="correo"
+                type="email"
+                placeholder="Correo"
+                required>
+
+            <button type="submit">
+                Enviar
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+
+    <footer id="contacto">
+
+        <p>📍 Medellín - Colombia</p>
+
+        <p>📞 3000000000</p>
+
+        <p>© 2026 Lula Football</p>
+
+    </footer>
+
+</body>
+</html>
